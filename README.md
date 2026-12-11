@@ -168,5 +168,12 @@ favourite songs, reviews and administrative management. The project
 provided practical experience in developing a dynamic web application,
 connecting it to a relational database, testing its functionality and
 deploying it online.
+# 18. PRACTICAL PROJECT DEMONSTRATION
+
+The following video demonstrates the practical operation of the Online Music Streaming (Catalog) System, including artist registration and song uploads, listener music browsing and playback, and administrator functionality.
+
+**Watch the practical demonstration:**
+
+[Click here to watch the Music Catalog System demonstration](https://drive.google.com/file/d/1I_-9ILXLGhORA9IADq-g0xnz-ke_Fwk1/view?usp=sharing)
 
 **Thank you.**
