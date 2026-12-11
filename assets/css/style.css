@@ -1,0 +1,476 @@
+/* General page styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+/* Website heading */
+h1 {
+    color: #1DB954;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Introduction paragraph */
+body > p {
+    text-align: center;
+    color: #cccccc;
+}
+
+/* Navigation bar */
+ nav {
+    background-color: #222222;
+    padding: 18px;
+    text-align: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #1DB954;
+}
+
+/* Main content */
+h2 {
+    color: #1DB954;
+    margin-left: 30px;
+    margin-top: 35px;
+}
+
+body > p:last-child {
+    margin: 30px;
+}/* Main content layout */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Welcome section */
+.welcome {
+    text-align: center;
+    padding: 30px;
+    background-color: #222222;
+    border-radius: 10px;
+}
+
+/* Search section */
+.search {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.search input {
+    width: 50%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.search button {
+    padding: 14px 25px;
+    background-color: #1DB954;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search button:hover {
+    background-color: #169c46;
+}
+
+/* Featured songs */
+.songs {
+    background-color: #222222;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222222;
+    color: #cccccc;
+    margin-top: 50px;
+}/* Song cards container */
+.song-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+/* Individual song card */
+.song-card {
+    background-color: #333333;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+/* Card hover effect */
+.song-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Song cover */
+.song-cover {
+    background-color: #1DB954;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    border-radius: 10px;
+}
+
+/* Song title */
+.song-card h3 {
+    color: #1DB954;
+}
+
+/* Song details */
+.song-card p {
+    color: #cccccc;
+}/* Play buttons */
+.play-button {
+    background-color: #1DB954;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.play-button:hover {
+    background-color: #169c46;
+    transform: scale(1.05);
+}
+/* ===== PROFESSIONAL MUSIC CARD DESIGN ===== */
+
+.song-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.song-card {
+    background: linear-gradient(145deg, #292929, #1e1e1e);
+    width: 250px;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #383838;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.song-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(29, 185, 84, 0.18);
+}
+
+/* Song cover images */
+.song-card img:not([alt="Artist Profile Picture"]) {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* Artist profile pictures */
+.song-card img[alt="Artist Profile Picture"] {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+/* Song titles */
+.song-card h3 {
+    color: #1DB954;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+/* Song information */
+.song-card p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+/* Audio player */
+.song-card audio {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* Search input improvements */
+.search input {
+    max-width: 450px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.search input:focus {
+    border: 2px solid #1DB954;
+}
+
+/* Buttons */
+button {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.04);
+}
+
+/* Responsive design for small screens */
+@media (max-width: 600px) {
+    .song-container {
+        gap: 15px;
+    }
+
+    .song-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .search input {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+/* ===== PROFESSIONAL HEADER ===== */
+
+header {
+    background: linear-gradient(135deg, #101010, #1c3526);
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 2px solid #1DB954;
+}
+
+header h1 {
+    font-size: 34px;
+    margin: 10px 0;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #cccccc;
+    font-size: 16px;
+}
+
+/* ===== PROFESSIONAL NAVIGATION ===== */
+
+nav {
+    background-color: #181818;
+    padding: 20px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #333333;
+}
+
+nav a {
+    display: inline-block;
+    color: #eeeeee;
+    text-decoration: none;
+    margin: 5px 12px;
+    padding: 10px 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #121212;
+    background-color: #1DB954;
+    transform: translateY(-2px);
+}
+
+/* ===== WELCOME SECTION ===== */
+
+.welcome {
+    background: linear-gradient(135deg, #222222, #183b29);
+    padding: 45px 25px;
+    border: 1px solid #333333;
+}
+
+.welcome h2 {
+    margin-left: 0;
+    font-size: 28px;
+}
+
+.welcome p {
+    color: #dddddd;
+    font-size: 17px;
+}
+/* ===== PROFESSIONAL FOOTER ===== */
+
+footer {
+    background: linear-gradient(135deg, #181818, #10251a);
+    color: #cccccc;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 60px;
+    border-top: 2px solid #1DB954;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+footer p:first-child {
+    color: #1DB954;
+    font-weight: bold;
+}
+/* ===== LISTENER DASHBOARD BUTTONS ===== */
+
+.song-card a {
+    display: inline-block;
+    background-color: #1DB954;
+    color: #121212;
+    text-decoration: none;
+    padding: 10px 16px;
+    margin: 6px 3px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.song-card a:hover {
+    background-color: #1ed760;
+    transform: scale(1.05);
+}
+/* Manage Users Live Search */
+
+#userSearch {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 12px 15px;
+    margin: 20px 0 12px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background-color: #222;
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#userSearch:focus {
+    outline: none;
+    border-color: #1DB954;
+}
+
+#userResults {
+    margin-top: 25px;
+}
+
+#userResults .song-card {
+    margin-bottom: 20px;
+}
+
+main > a[href="admin_users.php"] {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #1DB954;
+    text-decoration: none;
+}
+
+main > a[href="admin_users.php"]:hover {
+    text-decoration: underline;
+}
+/* Manage Songs Live Search */
+
+#songSearch {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 12px 15px;
+    margin: 20px 0 12px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background-color: #222;
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#songSearch:focus {
+    outline: none;
+    border-color: #1DB954;
+}
+
+#songResults {
+    margin-top: 25px;
+}
+
+#songResults .song-card {
+    margin-bottom: 20px;
+}
+
+main > a[href="admin_songs.php"] {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #1DB954;
+    text-decoration: none;
+}
+
+main > a[href="admin_songs.php"]:hover {
+    text-decoration: underline;
+}
+/* Sticky Navigation Bar */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #121212;
+    padding: 15px;
+}
+/* Sticky Admin Navigation */
+
+header nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #222222;
+    width: 100%;
+    box-sizing: border-box;
+}
